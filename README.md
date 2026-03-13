@@ -1,5 +1,21 @@
 # Next.js template
 
+## Plan
+- Search
+	- Autocomplete
+	- Instatnsearch
+- Category pages
+- Recomend aions
+- Geneartign guides
+- Cacheing
+- Suggested filters
+- Tools
+	- Streaming
+- Going further cleo
+- Federated experience (composition)
+
+
+
 This is a Next.js template with shadcn/ui.
 
 ## Adding components
